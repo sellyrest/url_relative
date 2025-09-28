@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practice</title>
+</head>
+<body>
+    <h1>This is Main page</h1>
+    <label for="web_programming">How Web Programming is:</label>
+    <textarea id="web_programming" name="web_programming" rows="4" cols="50">
+        coding is fun guys</textarea>
+    <picture>
+        <img src="img/cutie.jpg" alt="Fallback Image" style="width:100px; padding:30px; margin-bottom:5%;"/>
+        <source media="(min-width: 650px)" srcset="img/cat.jpg">
+        <img src="img/cat.jpg" alt="Fallback Image" style="width:100px; padding:30px; margin-bottom:5%;"/>
+        <source media="(min-width: 550px)" srcset="img/cutie.jpg">
+    </picture>
+    <video width="500" height="300" controls autoplay>
+        <source
+        src="https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"
+        type="video/mp4"/>
+        Not supported
+    </video>
+    <audio controls autoplay>
+        <source
+        src="http://www.sousound.com/music/healing/healing_01.mp3"
+        type="audio/mp3"/>
+    </audio>
+    <table>
+        <tr>
+        <td>Row 1: Col 1</td>
+        <td>Row 1: Col 2</td>
+        <td>Row 1: Col 3</td>
+        <td>Row 1: Col 4</td>
+        <td>Row 1: Col 5</td>
+        </tr>
+        <tr>
+        <td>Row 2: Col 1</td>
+        <td>Row 2: Col 2</td>
+        <td>Row 2: Col 3</td>
+        <td>Row 2: Col 4</td>
+        <td>Row 2: Col 5</td>
+        </tr>
+    </table>
+    <table>
+        <tr>
+        <th>Header 1</th>
+        <th>Header 2</th>
+        <th>Header 3</th>
+        <th>Header 4</th>
+        <th>Header 5</th>
+        </tr>
+        <tr>
+        <td>Row 1: Col 1</td>
+        <td>Row 1: Col 2</td>
+        <td>Row 1: Col 3</td>
+        <td>Row 1: Col 4</td>
+        <td>Row 1: Col 5</td>
+        </tr>
+    </table>
+    <table>
+        <thead>
+        <tr>
+        <th>Student ID</th>
+        <th>Student Name</th>
+        <th>Major</th>
+        <th>Score</th>
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+        <td>001202200001</td>
+        <td>John Doe</td>
+        <td>Informatics</td>
+        <td>90</td>
+        </tr>
+        <tr>
+        <td>001202200002</td>
+        <td>Jane Doe</td>
+        <td>Informatics</td>
+        <td>80</td>
+        </tr>
+        </tbody>
+        <tfoot>
+        <tr>
+        <td></td>
+        <td></td>
+        <td>Sum</td>
+        <td>170</td>
+        </tr>
+        </tfoot>
+    </table>
+    <table>
+        <tr>
+        <td rowspan="2">Row 1 and Row 2: Col 1</td>
+        <td colspan="2">Row 1: Col 2 and 3</td>
+        <td>Row 1: Col 4</td>
+        <td>Row 1: Col 5</td>
+        </tr>
+        <tr>
+        <td>Row 2: Col 2</td>
+        <td>Row 2: Col 3</td>
+        <td>Row 2: Col 4</td>
+        <td>Row 2: Col 5</td>
+        </tr>
+    </table>
+    <style>
+        table, tr, td {
+        border: 1px solid black;
+        }
+    </style>
+    <table border="2" text-align: center; width: 400px; height: 400px;">
+        <tr>
+          <td colspan="3">A</td>
+          <td>B</td>
+          <td rowspan="4">C</td>
+        </tr>
+        <tr>
+          <td rowspan="3">D</td>
+          <td colspan="3">E</td>
+        </tr>
+        <tr>
+        </tr>
+        <tr>
+          <td>F</td>
+          <td>G</td>
+          <td>H</td>
+        </tr>
+    </table>
+</body>
+</html>
